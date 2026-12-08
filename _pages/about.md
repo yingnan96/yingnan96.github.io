@@ -20,5 +20,6 @@ We are always expecting self-motivated and hardworking students. Please contact 
 📧 **Email:** yingnan.zhao@utsa.edu
 
 ## News
+[November. 2026] One short paper is accepted by 2026 Design, Automation and Test in Europe (DATE). \
 [October. 2026] One paper is accepted by IEEE Computer Architecture Letters. \
 [April. 2026] One paper is accepted by IEEE Transactions on Parallel and Distributed Systems.
